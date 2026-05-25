@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lekarska Ordinacija</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="nav-bar">
+        <span class="nav-logo">MedCentar</span>
+        <div class="nav-menu">
+            <a href="#">Početna</a>
+            <a href="#tim">Tim lekara</a>
+            <a href="#specijalizacije">Specijalizacije</a>
+            <a href="#zakazivanje">Zakazivanje</a>
+        </div>
+    </div>
+
+    <div class="glavni-kontejner">
+        <div class="sadrzaj-blok">
+            
+            <div class="tekst-strana">
+                <h1 class="glavni-naslov">LEKARSKA ORDINACIJA</h1>
+                <ul class="lista-podataka">
+                    <li>Upoznajte naš stručni tim lekara</li>
+                    <li>Pogledajte naše medicinske specijalizacije</li>
+                    <li>Zakažite pregled brzo i jednostavno</li>
+                </ul>
+            </div>
+
+            <div class="dugme-strana">
+                <a href="#zakazivanje" class="akcija-link">Zakaži pregled</a>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="tim" class="sekcija">
+        <h2>Naš tim lekara</h2>
+        <div class="tim-mreza">
+            <div class="lekar-kartica">
+                <h3>Dr Marko Nikolić</h3>
+                <p>Specijalista kardiologije</p>
+            </div>
+            <div class="lekar-kartica">
+                <h3>Dr Jelena Petrović</h3>
+                <p>Specijalista pedijatrije</p>
+            </div>
+            <div class="lekar-kartica">
+                <h3>Dr Milan Jovanović</h3>
+                <p>Opšta medicina</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="specijalizacije" class="sekcija bela-pozadina">
+        <h2>Medicinske specijalizacije</h2>
+        <div class="centriran-sadrzaj">
+            <ul class="med-lista">
+                <li><strong>Kardiologija</strong> - Pregledi srca i krvnih sudova</li>
+                <li><strong>Pedijatrija</strong> - Zdravstvena zaštita dece i omladine</li>
+                <li><strong>Opšta medicina</strong> - Preventivni i dijagnostički pregledi</li>
+                <li><strong>Ultrazvučna dijagnostika</strong> - Savremeni ultrazvučni aparati</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="zakazivanje" class="sekcija">
+        <h2>Zakazivanje pregleda</h2>
+        <form class="zakazi-forma" onsubmit="alert('Pregled je uspešno zakazan!'); return false;">
+            <div class="input-grupa">
+                <label for="pacijent">Ime i prezime pacijenta:</label>
+                <input type="text" id="pacijent" required placeholder="Unesite Vaše ime">
+            </div>
+            
+            <div class="input-grupa">
+                <label for="lekar">Izaberite lekara:</label>
+                <select id="lekar">
+                    <option value="nikolic">Dr Marko Nikolić (Kardiolog)</option>
+                    <option value="petrovic">Dr Jelena Petrović (Pedijatar)</option>
+                    <option value="jovanovic">Dr Milan Jovanović (Opšta praksa)</option>
+                </select>
+            </div>
+
+            <div class="input-grupa">
+                <label for="datum">Izaberite datum:</label>
+                <input type="date" id="datum" required>
+            </div>
+
+            <button type="submit" class="dugme-posalji">Potvrdi zakazivanje</button>
+        </form>
+    </div>
+
+    <div class="dno-stranice">
+        <p>&copy; 2026 MedCentar Ordinacija</p>
+    </div>
+
+</body>
+</html>

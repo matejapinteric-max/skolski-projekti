@@ -1,0 +1,214 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Impact', 'Arial Black', sans-serif;
+}
+
+p, a, td, span {
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #1a1a1a;
+}
+
+.klub-nav {
+    background-color: #111111;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid #ff007f;
+}
+
+.klub-logo {
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.klub-linkovi a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.klub-linkovi a:hover {
+    color: #ff007f;
+}
+
+.hero-sport {
+    background-color: #1f242d;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+    border-bottom-right-radius: 50px;
+    border-bottom-left-radius: 50px;
+}
+
+.hero-okvir {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.naslov-klub {
+    font-size: 42px;
+    color: #ff007f;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.podtekst-klub {
+    font-size: 16px;
+    color: #cccccc;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.dugme-sport {
+    display: inline-block;
+    background-color: #ff9900;
+    color: black;
+    text-decoration: none;
+    padding: 12px 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 0px;
+    letter-spacing: 1px;
+}
+
+.dugme-sport:hover {
+    background-color: #e68a00;
+}
+
+.sekcija-sport {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.sekcija-naslov {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #111111;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.tamna-sekcija {
+    background-color: #ffffff;
+    max-width: 100%;
+    border-top: 1px solid #e0e0e0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.mreza-igraca {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.igrac-kartica {
+    background-color: #ffffff;
+    border-top: 5px solid #ff007f;
+    border-radius: 8px;
+    padding: 30px 20px;
+    width: 240px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.dres-broj {
+    font-size: 36px;
+    color: #dddddd;
+    margin-bottom: 10px;
+}
+
+.igrac-kartica h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.pozicija {
+    font-size: 14px;
+    color: #666666;
+}
+
+.raspored-lista {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.utakmica-red {
+    background-color: #f9f9f9;
+    border-left: 4px solid #ff9900;
+    margin-bottom: 15px;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.datum-meca {
+    font-weight: bold;
+    color: #666666;
+}
+
+.timovi {
+    font-size: 16px;
+}
+
+.vreme-meca {
+    background-color: #111111;
+    color: white;
+    padding: 5px 10px;
+    font-size: 13px;
+    border-radius: 4px;
+}
+
+.sport-tabela {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+.sport-tabela th, .sport-tabela td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.sport-tabela th {
+    background-color: #111111;
+    color: white;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+.nas-tim {
+    background-color: #fff0f5;
+    font-weight: bold;
+}
+
+.klub-footer {
+    background-color: #111111;
+    color: #777777;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 13px;
+    margin-top: 40px;
+}
